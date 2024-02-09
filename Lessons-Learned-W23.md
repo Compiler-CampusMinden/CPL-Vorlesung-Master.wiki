@@ -20,7 +20,7 @@
 
 # What could've gone better
 
-- Projekt (JavaC/VM) spannend, aber zu groß (und insbesondere anfangs zu unübersichtlich): Spezialisierung, dadurch kein durchgehender Lerneffekt
+- Projekt (JavaC/VM) spannend und lehrreich, aber zu groß (und insbesondere zu Beginn zu unübersichtlich): starke Spezialisierung, dadurch kein durchgehender Lerneffekt
 - Vorlesungsinhalte nicht ausreichend in Projekt nutzbar/eingesetzt/geübt
 - Prüfungsinhalte sind Vorlesungsinhalte 
 - 20 Minuten sind für Vorträge viel zu wenig 
