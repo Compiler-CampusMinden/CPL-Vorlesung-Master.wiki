@@ -32,5 +32,5 @@
 - Klassische Übungszettel zu den wichtigsten Vorlesungsinhalten, insbesondere zu den theoretischen Teilen
 - Algorithmen "einfach mal" programmieren und visualisieren
 - Projekt kleiner gestalten und kleinere Teams bilden (alle machen alles); insbesondere mehr Bezug zur Vorlesung
-- Eventuell den [EoC](https://github.com/IUCompilerCourse/Essentials-of-Compilation) nutzen: Ramp-Up, danach inkrementelles Vorgehen?
+- Eventuell den [EoC-Ansatz](https://github.com/IUCompilerCourse/Essentials-of-Compilation) nutzen: Ramp-Up, danach inkrementelles Vorgehen?
 - Vorträge zu zweit und 60..90 Minuten Dauer (?)
