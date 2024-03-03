@@ -8,6 +8,31 @@
 
 
 
+# Feedback Students
+
+- Flipped Classroom super
+    - Videos zu langsam/zu schnell
+- Vorlesung
+    - deutlich zu Parser-lastig
+    - zu wenig Themen im hinteren Teil der Pipeline: IR, Typen, Typinferenz, Laufzeit, VM und Byte Code, Garbage Collection, …
+    - Programmiersprachen/-paradigmen stärker einbringen
+- Projekt:
+    - Zu groß, zu unübersichtlich am Anfang
+    - Abstimmungsaufwand in der Gruppe zu hoch
+    - Inselbildung: Fokus auf bestimmte Themen, wenig Erfahrung mit den anderen Bereichen
+- Praktikum: 
+    - kleinere, regelmäßige Aufgabenblätter wären schön
+    - Bewertung der Arbeit (aka Note) wäre schön
+- Edmonton:
+    - Termin 1 und 3 waren super
+    - Termin 2 naja … 
+- Organisation
+    - Discussions auf GH super
+    - Google-Calender super
+    - Videos auf YouTube super
+
+
+
 # What went well
 
 - Students had a lot of fun (both UoA and HSBI)
